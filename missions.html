@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missions // Pallabi Mukherjee Dossier</title>
+
+  <!-- Google Fonts: Bold Condensed Display (Anton) + Clean Monospace (JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Shared Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dossier-sheet">
+
+    <!-- SHARED TOP NAVIGATION BAR -->
+    <header class="top-nav">
+      <div class="nav-brand">
+        <span class="doc-tag">TOP SECRET // DATASHEET</span>
+        <span class="doc-sub">BIOTECH &amp; DATA SCIENCE DIVISION</span>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">// DOSSIER</a>
+        <a href="summary.html">// SUMMARY</a>
+        <a href="arsenal.html">// ARSENAL</a>
+        <a href="missions.html" class="active" aria-current="page">// MISSIONS</a>
+        <a href="contact.html">// CONTACT</a>
+      </nav>
+    </header>
+
+    <!-- MAIN CONTENT: ACTIVE & COMPLETED MISSIONS -->
+    <main class="page-content">
+
+      <section class="page-header">
+        <div class="classification-row">
+          <span class="badge badge-olive">SECTION 04</span>
+          <span class="badge badge-dark">FIELD OPERATIONS</span>
+        </div>
+        <h1 class="page-title">MISSIONS</h1>
+        <p class="page-subtitle">Active biomedical intelligence build, completed analytics engines, and scientific research.</p>
+      </section>
+
+      <!-- =====================================================
+           ACTIVE MISSION // IN PROGRESS
+           ===================================================== -->
+      <section class="section-block active-mission-section">
+        <div class="section-heading">
+          <h2>ACTIVE MISSION // IN PROGRESS</h2>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <article class="active-mission-card">
+          <div class="panel-header">
+            <span class="panel-code">MISSION 00 // BIOMEDICAL LITERATURE INTELLIGENCE</span>
+            <span class="badge badge-progress">
+              <span class="status-dot" aria-hidden="true"></span>
+              IN PROGRESS // WEEKS 1&ndash;2 OF 8
+            </span>
+          </div>
+
+          <h3 class="mission-title">
+            Biomedical Research Assistant
+            <span class="mission-slug">biomed-research-assistant</span>
+          </h3>
+
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>Europe PMC REST API</li>
+            <li>Pandas</li>
+            <li>SQLite</li>
+            <li>RAG (Planned)</li>
+          </ul>
+
+          <div class="mission-details">
+            <p><strong>OBJECTIVE:</strong> End-to-end research intelligence tool exploring Alzheimer's disease literature using the public Europe PMC REST API.</p>
+          </div>
+
+          <div class="mission-subblock">
+            <span class="subblock-label">ROADMAP &amp; PROGRESS</span>
+            <ul class="impact-list">
+              <li><strong>Phase 1 (Current):</strong> Automated metadata ingestion via <code class="inline-code">fetch_papers.py</code>, nested JSON cleaning with Pandas, and publication-trend EDA visualizations.</li>
+              <li><strong>Phase 2 (Next):</strong> Persisting structured literature metadata in SQLite (SQL joins &amp; CTEs) with lightweight ML/analytics.</li>
+              <li><strong>Phase 3 (Target):</strong> Evolving into a deployed Biomedical RAG Assistant that retrieves public research documents, cites sources, and flags uncertainty.</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- =====================================================
+           COMPLETED MISSIONS
+           ===================================================== -->
+      <section class="section-block">
+        <div class="section-heading">
+          <h2>COMPLETED MISSIONS</h2>
+          <span class="section-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="missions-list">
+
+          <!-- Mission 01 -->
+          <article class="mission-card">
+            <div class="panel-header">
+              <span class="panel-code">MISSION 01 // COMMERCIAL ANALYTICS</span>
+              <span class="badge badge-olive">COMPLETED</span>
+            </div>
+
+            <h3 class="mission-title">Construction Intelligence &amp; Commercial Analytics Engine</h3>
+
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>ANSI SQL</li>
+              <li>SQLite (3NF)</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Scikit-learn</li>
+              <li>Streamlit</li>
+              <li>Plotly</li>
+              <li>Power BI</li>
+            </ul>
+
+            <div class="mission-details">
+              <p><strong>OBJECTIVE:</strong> End-to-end commercial and field-quality analytics platform for EPC civil infrastructure projects, solving cashflow bottlenecks, vendor cost overruns, and client payment retention delays.</p>
+            </div>
+
+            <div class="mission-subblock">
+              <span class="subblock-label">KEY DELIVERABLES &amp; IMPACT</span>
+              <ul class="impact-list">
+                <li>Engineered a 7-table 3NF SQLite database and automated ETL pipeline integrating Work Orders, Purchase Orders, Tax Invoices, BOQ items, and inspection logs.</li>
+                <li>Built production SQL queries using Window Functions (<code class="inline-code">SUM() OVER</code>, <code class="inline-code">DENSE_RANK()</code>) and CTEs to track cumulative billing and flag subcontractor PO commitments exceeding 80% budget utilization.</li>
+                <li>Trained Random Forest &amp; Logistic Regression models (with group-wise median imputation and regex feature extraction) to predict 28-day concrete strength compliance from Ultrasonic Pulse Velocity (54.02% feature importance), accelerating client retention-release cycles by 21&ndash;28 days.</li>
+                <li>Built a multi-class structural damage severity classifier (ratings 1&ndash;5) and served live predictions via an interactive Streamlit dashboard alongside a Power BI Star Schema architecture.</li>
+              </ul>
+            </div>
+
+            <div class="mission-footer">
+              <a href="https://github.com/Pallabi5200/Civil_Engineering_Data_Science_Project" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                GITHUB REPOSITORY &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Mission 02 -->
+          <article class="mission-card">
+            <div class="panel-header">
+              <span class="panel-code">MISSION 02 // AEROSPACE PREDICTION</span>
+              <span class="badge badge-olive">COMPLETED</span>
+            </div>
+
+            <h3 class="mission-title">SpaceX Falcon 9 Landing Success Prediction</h3>
+
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Scikit-learn</li>
+              <li>Plotly Dash</li>
+              <li>Folium</li>
+              <li>BeautifulSoup</li>
+            </ul>
+
+            <div class="mission-details">
+              <p><strong>OBJECTIVE:</strong> Analyzed SpaceX Falcon 9 launch records to uncover factors driving first-stage booster landing success and predict mission outcomes.</p>
+            </div>
+
+            <div class="mission-subblock">
+              <span class="subblock-label">KEY DELIVERABLES &amp; IMPACT</span>
+              <ul class="impact-list">
+                <li>Collected and wrangled launch data from the SpaceX REST API and web pages via BeautifulSoup, followed by SQL and visual EDA across launch sites and payload masses.</li>
+                <li>Built interactive Folium launch-site maps and a Plotly Dash analytics app.</li>
+                <li>Evaluated Logistic Regression, SVM, Decision Tree, and KNN models, achieving 83.33% best test accuracy.</li>
+              </ul>
+            </div>
+
+            <div class="mission-footer">
+              <a href="https://github.com/Pallabi5200/IBM-Data-Science-Capstone" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                GITHUB REPOSITORY &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Mission 03 -->
+          <article class="mission-card">
+            <div class="panel-header">
+              <span class="panel-code">MISSION 03 // BIOINFORMATICS RESEARCH</span>
+              <span class="badge badge-dark">COMPLETED // VISVA-BHARATI UNIVERSITY</span>
+            </div>
+
+            <h3 class="mission-title">Computational Drug Discovery &mdash; M.Sc. Thesis Research</h3>
+
+            <div class="mission-details">
+              <p><strong>OBJECTIVE:</strong> Analyzed biological datasets for drug-discovery research using QSAR modeling, ADMET screening, and molecular docking to evaluate candidate compounds.</p>
+            </div>
+          </article>
+
+          <!-- Mission 04 -->
+          <article class="mission-card">
+            <div class="panel-header">
+              <span class="panel-code">MISSION 04 // ECOLOGICAL DATA ANALYSIS</span>
+              <span class="badge badge-dark">COMPLETED // NCBS BANGALORE</span>
+            </div>
+
+            <h3 class="mission-title">Honeybee Thermal-Tolerance Analysis &mdash; Summer Research Fellow</h3>
+
+            <div class="mission-details">
+              <p><strong>OBJECTIVE:</strong> Analyzed thermal-tolerance datasets across honeybee species to identify resilience patterns under environmental stress (Indian Academy of Sciences).</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <div class="action-row">
+        <a href="contact.html" class="btn btn-primary">NEXT: CONTACT CHANNELS &rarr;</a>
+        <a href="arsenal.html" class="btn btn-outline">&larr; BACK TO ARSENAL</a>
+      </div>
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="dossier-footer">
+      <p class="footer-quote">&ldquo;From biological systems to SQL pipelines&mdash;every complex problem has an underlying pattern.&rdquo;</p>
+      <div class="footer-meta">
+        <span>FILE: PALLABI MUKHERJEE // DATA STRATEGIST</span>
+        <span>STATUS: ACTIVE // OPEN TO WORK</span>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Local design references (not part of the live site)
+inspirations/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
